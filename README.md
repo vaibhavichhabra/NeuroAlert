@@ -6,6 +6,8 @@ Amity International School, Pushp Vihar, Delhi NCR.
 
 **This is a screening aid, not a diagnosis.** It supports medical judgement.
 
+https://neuroalertai.streamlit.app/
+
 ## Setup
 
 ```bash
